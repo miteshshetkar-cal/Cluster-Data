@@ -31,12 +31,12 @@ function HostInfo({ cluster_data }) {
             width: 'auto',
         },
         {
-            name: 'CPU Cores',
+            name: 'CPU Core',
             selector: row => row.num_cpu_cores,
             sortable: true,
         },
         {
-            name: 'Memory(GB)',
+            name: 'Memory',
             selector: row => row.memory_gb,
             sortable: true,
         },
