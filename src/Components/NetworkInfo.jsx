@@ -44,21 +44,7 @@ export const NetworkInfo = ({ cluster_data }) => {
 
         },
     ];
-    // const diskColumns = [
-    //     { name: 'Disk ID', selector: row => row.disk_id },
-    //     { name: 'Disk Label', selector: row => row.disk_label },
-    //     { name: 'Disk Size(GB)', selector: row => row.disk_size_gb },
-    //     { name: 'Disk Type', selector: row => row.disk_type },
-    //     { name: 'Storage Path', selector: row => row.disk_storage_path },
-    // ];
-
-    // const networkColumns = [
-    //     { name: 'Network ID', selector: row => row.network_id },
-    //     { name: 'Network Name', selector: row => row.network_name },
-    //     { name: 'MAC Address', selector: row => row.mac_address },
-    //     { name: 'IP Address', selector: row => row.ip_address },
-    // ];
-
+  
     return (
 
         <div style={{ padding: '20px', fontFamily: 'Arial, sans-serif' }}>
